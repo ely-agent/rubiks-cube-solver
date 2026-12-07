@@ -30,7 +30,7 @@ function solveOne(facelets) {
   // Pass 2: keep probing for a shorter one when pass 1 was long; a candidate
   // replaces the best only after it validates on the cube.
   if (!best || len(best) >= 19) {
-    const more = new m2p.Search().solution(facelets, 19, 5e3, 5e3) || '';
+    const more = new m2p.Search().solution(facelets, 20, 3e3, 3e3) || '';
     if (valid(facelets, more) && (!best || len(more) < len(best))) best = more;
   }
   // Last resort: the unconstrained search.
